@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Poorna ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.card {
+  background: rgba(0,0,0,0.35);
+  padding: 25px;
+  border-radius: 25px;
+  max-width: 360px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.heart {
+  font-size: 45px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+h1 { font-size: 24px; }
+h2 { font-size: 18px; margin-bottom: 10px; }
+
+.gallery {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin: 15px 0;
+}
+
+.gallery img {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 2px solid white;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+footer {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="heart">❤️</div>
+
+  <h1 id="wishTitle"></h1>
+  <h2>My Dear Poorna ❤️</h2>
+
+  <div class="gallery">
+    <img src="pic1.jpg">
+    <img src="pic2.jpg">
+    <img src="pic3.jpg">
+  </div>
+
+  <p id="wishMessage"></p>
+  <footer>Happy Valentine’s Day 💘</footer>
+</div>
+
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const hour = new Date().getHours();
+let title = "";
+let message = "";
+
+if (hour >= 5 && hour < 12) {
+  title = "Good Morning ☀️";
+  message = "Good morning my love 💖 Every sunrise feels special because of you. Happy Valentine’s Day, Poorna ❤️";
+} 
+else if (hour >= 12 && hour < 17) {
+  title = "Good Afternoon 🌹";
+  message = "Thinking of you every second, Poorna ❤️ You are my forever Valentine 💕";
+} 
+else if (hour >= 17 && hour < 21) {
+  title = "Good Evening 🌆";
+  message = "Evenings are beautiful when I think of you 💫 Happy Valentine’s Day my love ❤️";
+} 
+else {
+  title = "Good Night 🌙";
+  message = "Sleep well my love 😴 You are my today, tomorrow, and forever. Happy Valentine’s Day, Poorna ❤️";
+}
+
+document.getElementById("wishTitle").innerText = title;
+document.getElementById("wishMessage").innerText = message;
+</script>
+
+</body>
+</html>
